@@ -1,3 +1,6 @@
+latitude,longitude,elevation,utc_offset_seconds,timezone,timezone_abbreviation
+47.697712,-122.07921,14,0,GMT,GMT
+,,,,,
 ,Seattle,Porto,Rieti,Tokyo,Ulaanbatar
 time,temperature_2m (°C),temperature_2m (°C),temperature_2m (°C),temperature_2m (°C),temperature_2m (°C)
 1980-01-06T00:00,1.2,5.3,4.4,3.1,-25.7
